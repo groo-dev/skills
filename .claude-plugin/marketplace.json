@@ -1,0 +1,57 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "groo-dev",
+  "description": "Skills for the Groo dev team. Third-party plugins are pinned to reviewed commits.",
+  "owner": {
+    "name": "groo-dev",
+    "url": "https://github.com/groo-dev"
+  },
+  "plugins": [
+    {
+      "name": "groo",
+      "description": "Groo's own skills: launchpad (scaffold Cloudflare multi-project repos) and feedback-sdk (add the feedback widget).",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/launchpad", "./skills/feedback-sdk"],
+      "category": "development"
+    },
+    {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task. Includes hooks.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DietrichGebert/ponytail.git",
+        "sha": "5cc61361772831d090f2f4c37129580d3be692ff"
+      },
+      "homepage": "https://github.com/DietrichGebert/ponytail",
+      "category": "productivity"
+    },
+    {
+      "name": "archify",
+      "description": "Architecture, workflow, sequence and data-flow diagrams from requirements or a codebase, as standalone HTML. Needs Node 18+.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tt-a1i/archify.git",
+        "sha": "3383334ae2d443457af080e4f611e94c26cf12a6"
+      },
+      "strict": false,
+      "skills": ["./archify", "./archify-pr"],
+      "homepage": "https://github.com/tt-a1i/archify",
+      "category": "development"
+    },
+    {
+      "name": "security-audit",
+      "description": "Cloudflare's source-first security review and audit of codebases, services and single changes. Needs Node.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cloudflare/security-audit-skill.git",
+        "path": "skills",
+        "sha": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6"
+      },
+      "strict": false,
+      "skills": ["./security-audit"],
+      "homepage": "https://github.com/cloudflare/security-audit-skill",
+      "category": "security"
+    }
+  ]
+}
